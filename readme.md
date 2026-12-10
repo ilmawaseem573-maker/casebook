@@ -1,6 +1,9 @@
-# Azure Hub-and-Spoke Security Casebook
 
-Five fault-injection cases built on the [Azure Hub-and-Spoke Cloud Security](https://github.com) Terraform project (private AKS, Azure Firewall, Key Vault private endpoint, Workload Identity).
+# Azure Hub-and-Spoke Security CasebookFive fault-injection cases built on the 
+
+[Azure Hub-and-Spoke Cloud Security](https://github.com) Terraform project (private AKS, Azure Firewall, Key Vault private endpoint, Workload Identity).
+
+
 
 Each case follows the same steps: inject a fault, detect it with `terraform test`, fix it, and keep the test as a regression guard.
 
